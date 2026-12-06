@@ -624,6 +624,43 @@ a.card:hover .card-link {
     text-align: left;
     margin-top: 0.3rem;
 }
+/* Leadership photo grid */
+.leader-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 1.5rem;
+    margin: 2rem 0;
+}
+.leader-card {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+.leader-card:hover {
+    transform: translateY(-5px);
+}
+.leader-card img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+}
+.leader-card figcaption {
+    padding: 1rem 0.75rem 1.2rem;
+    border-top: 3px solid #ff4136;
+}
+.leader-card figcaption strong {
+    display: block;
+    color: #001f3f;
+    font-size: 1rem;
+}
+.leader-card figcaption span {
+    font-size: 0.85rem;
+    color: #333;
+}
 
 /* Newsletter */
 .newsletter {
@@ -688,6 +725,23 @@ a.card:hover .card-link {
 .newsletter .form-note {
     margin-top: 1rem;
     color: #cfd8e3;
+}
+/* YouTube embed */
+.video-embed {
+    position: relative;
+    aspect-ratio: 16 / 9;
+    margin: 2rem 0;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.15);
+    background: #001f3f;
+}
+.video-embed iframe {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
 }
 
 /* Responsive */
